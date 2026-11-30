@@ -4,7 +4,7 @@ document.body.appendChild(getSumBtn);
 
 const getSum = () => {
 //Add your code here
-  
+  let items  = document.querySelectorAll(".price");
 };
 
 getSumBtn.addEventListener("click", getSum);
